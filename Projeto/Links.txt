@@ -1,3 +1,5 @@
+Aluno: Arthur Longhi
+
 Link da apresentação em vídeo: https://youtu.be/LIhQJslP4Hc
 
 Link do repositório do código-fonte no GitHub: https://github.com/Arthurl0/BD-Projeto-Fase2
