@@ -1,0 +1,6 @@
+Link da apresentação em vídeo: https://youtu.be/2RbxetmksGU
+
+Link do repositório do código-fonte no GitHub: https://github.com/Arthurl0/Projeto-BD-2-Fase2
+
+Link do Diretório em nuvem no Drive contendo o documento, código-fonte, backup do banco de dados, imagens dos modelos conceitual e lógico, e apresentação em vídeo:
+https://drive.google.com/drive/folders/1Vto51U0yha-krX-hLXipG96aTioLvXOQ?usp=sharing
